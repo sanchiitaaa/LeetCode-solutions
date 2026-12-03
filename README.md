@@ -110,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0692-top-k-frequent-words](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0692-top-k-frequent-words) |
 | [0724-find-pivot-index](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0739-daily-temperatures) |
+| [0860-lemonade-change](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0860-lemonade-change) |
 | [0918-maximum-sum-circular-subarray](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0918-maximum-sum-circular-subarray) |
 | [0973-k-closest-points-to-origin](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0973-k-closest-points-to-origin) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -238,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0455-assign-cookies](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0455-assign-cookies) |
 | [0621-task-scheduler](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0621-task-scheduler) |
+| [0860-lemonade-change](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0860-lemonade-change) |
 ## Design
 |  |
 | ------- |
