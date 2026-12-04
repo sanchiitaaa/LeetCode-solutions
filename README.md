@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0018-4sum) |
 | [0039-combination-sum](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0039-combination-sum) |
 | [0053-maximum-subarray](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0057-insert-interval) |
 | [0152-maximum-product-subarray](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0152-maximum-product-subarray) |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0055-jump-game) |
 | [0131-palindrome-partitioning](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0131-palindrome-partitioning) |
 | [0152-maximum-product-subarray](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0152-maximum-product-subarray) |
 | [0516-longest-palindromic-subsequence](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0516-longest-palindromic-subsequence) |
@@ -237,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0055-jump-game) |
 | [0455-assign-cookies](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0455-assign-cookies) |
 | [0621-task-scheduler](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0621-task-scheduler) |
 | [0860-lemonade-change](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0860-lemonade-change) |
