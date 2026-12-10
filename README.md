@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0062-unique-paths](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0062-unique-paths) |
 | [0069-sqrtx](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0202-happy-number) |
 | [0367-valid-perfect-square](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0367-valid-perfect-square) |
 | [0509-fibonacci-number](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0509-fibonacci-number) |
@@ -144,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0062-unique-paths) |
+| [0070-climbing-stairs](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0070-climbing-stairs) |
 | [0131-palindrome-partitioning](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0131-palindrome-partitioning) |
 | [0152-maximum-product-subarray](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0198-house-robber) |
@@ -299,5 +301,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
