@@ -7,13 +7,13 @@ class Solution {
         for (int i = 0; i <= k; i++) {
             int[] temp = dist.clone();
 
-            for (int[] flight : flights) {
-                int u = flight[0];
-                int v = flight[1];
-                int price = flight[2];
+            for (int[] f : flights) {
+                int u = f[0];
+                int v = f[1];
+                int w = f[2];
 
                 if (dist[u] != Integer.MAX_VALUE) {
-                    temp[v] = Math.min(temp[v], dist[u] + price);
+                    temp[v] = Math.min(temp[v], dist[u] + w);
                 }
             }
 
