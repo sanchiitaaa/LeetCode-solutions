@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0198-house-robber](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0198-house-robber) |
+| [0200-number-of-islands](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0300-longest-increasing-subsequence](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0347-top-k-frequent-elements](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0347-top-k-frequent-elements) |
@@ -279,6 +280,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0130-surrounded-regions](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0130-surrounded-regions) |
+| [0200-number-of-islands](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0200-number-of-islands) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [1631-path-with-minimum-effort](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/1631-path-with-minimum-effort) |
 ## Combinatorics
@@ -293,6 +295,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0130-surrounded-regions](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0130-surrounded-regions) |
+| [0200-number-of-islands](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0200-number-of-islands) |
 | [0743-network-delay-time](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1631-path-with-minimum-effort](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/1631-path-with-minimum-effort) |
@@ -300,6 +303,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0130-surrounded-regions](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0130-surrounded-regions) |
+| [0200-number-of-islands](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0200-number-of-islands) |
 | [0743-network-delay-time](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1631-path-with-minimum-effort](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/1631-path-with-minimum-effort) |
@@ -322,6 +326,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0130-surrounded-regions](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0130-surrounded-regions) |
+| [0200-number-of-islands](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0200-number-of-islands) |
 | [1631-path-with-minimum-effort](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/1631-path-with-minimum-effort) |
 ## Dijkstra's Algorithm
 |  |
