@@ -297,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0200-number-of-islands) |
 | [0743-network-delay-time](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0743-network-delay-time) |
+| [0785-is-graph-bipartite](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1631-path-with-minimum-effort](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/1631-path-with-minimum-effort) |
 ## Breadth-First Search
@@ -305,12 +306,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0200-number-of-islands) |
 | [0743-network-delay-time](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0743-network-delay-time) |
+| [0785-is-graph-bipartite](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1631-path-with-minimum-effort](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/1631-path-with-minimum-effort) |
 ## Graph Theory
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0743-network-delay-time) |
+| [0785-is-graph-bipartite](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Shortest Path
 |  |
@@ -327,10 +330,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0130-surrounded-regions](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0200-number-of-islands) |
+| [0785-is-graph-bipartite](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0785-is-graph-bipartite) |
 | [1631-path-with-minimum-effort](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/1631-path-with-minimum-effort) |
 ## Dijkstra's Algorithm
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0743-network-delay-time) |
 | [1631-path-with-minimum-effort](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/1631-path-with-minimum-effort) |
+## Graph Coloring
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0785-is-graph-bipartite) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/sanchiitaaa/LeetCode-solutions/tree/master/0785-is-graph-bipartite) |
 <!---LeetCode Topics End-->
