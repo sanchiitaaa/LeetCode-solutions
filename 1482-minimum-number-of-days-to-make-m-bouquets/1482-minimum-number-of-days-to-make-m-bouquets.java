@@ -21,6 +21,7 @@ class Solution {
         }
 
         return low;
+    
     }
     public boolean canMake(int[] bloomDay, int m, int k, int day) {
         int count = 0;
